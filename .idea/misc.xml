@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/sl-express-gitflow-web/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-manager/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-driver/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-courier/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-customer/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-oms/sl-express-ms-oms-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-carriage/sl-express-ms-carriage-api/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-carriage/sl-express-ms-carriage-domain/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-carriage/sl-express-ms-carriage-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-sms/sl-express-ms-sms-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-sms/sl-express-ms-sms-domain/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-sms/sl-express-ms-sms-api/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-sdn/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-transport/sl-express-ms-transport-api/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-transport/sl-express-ms-transport-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-transport/sl-express-ms-transport-domain/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-mq/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-mongodb/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-service-scope/sl-express-ms-service-scope-api/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-service-scope/sl-express-ms-service-scope-domain/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-service-scope/sl-express-ms-service-scope-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-track/sl-express-ms-track-api/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-track/sl-express-ms-track-domain/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-track/sl-express-ms-track-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-work/sl-express-ms-work-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-work/sl-express-ms-work-domain/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-work/sl-express-ms-work-api/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-dispatch/sl-express-ms-dispatch-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-courier/sl-express-ms-courier-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-search/sl-express-ms-search-api/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-search/sl-express-ms-search-domain/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-search/sl-express-ms-search-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-driver/sl-express-ms-driver-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sl-express-ms-transport-info/sl-express-ms-transport-info-service/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_22" default="true" project-jdk-name="22" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

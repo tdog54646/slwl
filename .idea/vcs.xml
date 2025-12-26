@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-front/project-wl-yonghuduan-uniapp-vue3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-gateway" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-gitflow-web" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-mq" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-carriage/sl-express-ms-carriage-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-carriage/sl-express-ms-carriage-domain" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-carriage/sl-express-ms-carriage-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-courier/sl-express-ms-courier-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-dispatch/sl-express-ms-dispatch-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-driver/sl-express-ms-driver-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-front/project-slwl-admin-vue" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-oms/sl-express-ms-oms-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-search/sl-express-ms-search-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-search/sl-express-ms-search-domain" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-search/sl-express-ms-search-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-service-scope/sl-express-ms-service-scope-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-service-scope/sl-express-ms-service-scope-domain" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-service-scope/sl-express-ms-service-scope-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-sms/sl-express-ms-sms-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-sms/sl-express-ms-sms-domain" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-sms/sl-express-ms-sms-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-track/sl-express-ms-track-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-track/sl-express-ms-track-domain" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-track/sl-express-ms-track-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-transport-info/sl-express-ms-transport-info-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-transport/sl-express-ms-transport-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-transport/sl-express-ms-transport-domain" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-transport/sl-express-ms-transport-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-courier" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-customer" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-driver" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-web/sl-express-ms-web-manager" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-work/sl-express-ms-work-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-work/sl-express-ms-work-domain" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/sl-express-ms-work/sl-express-ms-work-service" vcs="Git" />
+  </component>
+</project>
